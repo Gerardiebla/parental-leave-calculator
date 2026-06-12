@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Australian Parental Leave Income Modeller</title>
+  <meta name="description" content="Plan household income across parental leave for Australian public servants — employer paid parental leave, purchased leave, annual leave, Centrelink Parental Leave Pay, HECS/HELP and 2025–26 tax.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f766e'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'%3E%24%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <h1>Parental Leave Income Modeller</h1>
+    <p>Plan household income across a parental leave period for Australian public servants —
+    employer paid parental leave, purchased leave, annual leave, Centrelink Parental Leave Pay,
+    HECS/HELP and income tax, fortnight by fortnight.</p>
+    <span class="badge">2025–26 tax settings · DEWR &amp; DTA EA presets</span>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="wrap">
+    <button type="button" data-tab="a" id="tab-a" class="active">Person A</button>
+    <button type="button" data-tab="b" id="tab-b">Person B</button>
+    <button type="button" data-tab="h">Household</button>
+    <button type="button" data-tab="assume">Assumptions</button>
+    <button type="button" id="printBtn" class="print-btn" title="Print or save as PDF">Print / PDF</button>
+  </div>
+</nav>
+
+<main>
+  <section class="panel active" id="panel-a" data-print-title="Person A">
+    <div class="layout">
+      <aside class="inputs person-form" id="form-a"></aside>
+      <div class="outputs" id="out-a"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-b" data-print-title="Person B">
+    <div class="layout">
+      <aside class="inputs person-form" id="form-b"></aside>
+      <div class="outputs" id="out-b"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-h" data-print-title="Household">
+    <div class="outputs" id="out-h"></div>
+  </section>
+
+  <section class="panel" id="panel-assume" data-print-title="Assumptions &amp; method">
+    <div class="prose" id="assumptions"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Disclaimer:</strong> This tool provides estimates only. Consult your payroll team and
+    a financial adviser before making decisions. Tax, Medicare, HECS/HELP and Centrelink settings
+    reflect 2025–26 rules as configured in this page's source; entitlements should be verified
+    against your enterprise agreement and with Services Australia.</p>
+    <p>Fully client-side — nothing you enter leaves your browser. Inputs are saved locally so you
+    can pick up where you left off.</p>
+  </div>
+</footer>
+
+<script src="tax.js"></script>
+<script src="ea.js"></script>
+<script src="app.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
